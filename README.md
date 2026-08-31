@@ -2,7 +2,7 @@
 
 🏫 I am a Postdoctoral Researcher with the [π Research Group](https://pi-lab.xyz/) at Nankai University, working with [Prof. Chongyi Li](https://li-chongyi.github.io/).
 
-🔍 My research focuses on understanding and enhancing visual content, particularly underwater images and scenes, while extending toward 3D vision, visual generation, and multimedia security.
+🔍 My research focuses on understanding and enhancing visual content, particularly underwater vision, while extending toward 3D vision, visual generation, and multimedia security.
 
 🤝 Always happy to connect, exchange ideas, and explore collaborations!
 
